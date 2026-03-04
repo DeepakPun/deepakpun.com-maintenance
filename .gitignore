@@ -1,0 +1,11 @@
+# Ignore Terraform state files (contains secrets in plain text!)
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Ignore your secrets file
+terraform.tfvars
+
+# Ignore sensitive system files
+.DS_Store
+.env
